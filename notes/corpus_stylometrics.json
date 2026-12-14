@@ -1,0 +1,636 @@
+{
+  "theses_count": 34,
+  "total_body_chars": 4624961,
+  "total_sentences": 39920,
+  "sentence_length": {
+    "mean": 63.1,
+    "median": 54,
+    "q1": 36,
+    "q3": 78,
+    "short_lt25_pct": 9.1,
+    "mid_25_60_pct": 49.6,
+    "long_gt60_pct": 41.4
+  },
+  "figure_table_citations": {
+    "如图X所示": {
+      "hits": 417,
+      "theses": 26
+    },
+    "（图X）": {
+      "hits": 1053,
+      "theses": 29
+    },
+    "由图X可知/可见": {
+      "hits": 8,
+      "theses": 3
+    },
+    "图X展示了/表明/显示": {
+      "hits": 70,
+      "theses": 18
+    },
+    "见图X": {
+      "hits": 46,
+      "theses": 19
+    },
+    "如表X所示": {
+      "hits": 192,
+      "theses": 27
+    },
+    "（表X）": {
+      "hits": 327,
+      "theses": 28
+    },
+    "表X列出/汇总/给出了": {
+      "hits": 28,
+      "theses": 12
+    },
+    "见表X": {
+      "hits": 116,
+      "theses": 27
+    }
+  },
+  "authentic_phrases": {
+    "赋存特征": {
+      "hits": 31,
+      "theses": 4
+    },
+    "环境行为": {
+      "hits": 312,
+      "theses": 20
+    },
+    "环境归趋": {
+      "hits": 108,
+      "theses": 8
+    },
+    "生态风险": {
+      "hits": 902,
+      "theses": 21
+    },
+    "优先排序": {
+      "hits": 13,
+      "theses": 4
+    },
+    "风险商": {
+      "hits": 56,
+      "theses": 6
+    },
+    "迁移转化": {
+      "hits": 55,
+      "theses": 13
+    },
+    "降解产物": {
+      "hits": 56,
+      "theses": 13
+    },
+    "转化产物": {
+      "hits": 180,
+      "theses": 10
+    },
+    "非靶向筛查": {
+      "hits": 144,
+      "theses": 7
+    },
+    "疑似筛查": {
+      "hits": 0,
+      "theses": 0
+    },
+    "置信度": {
+      "hits": 42,
+      "theses": 8
+    },
+    "特征碎片": {
+      "hits": 115,
+      "theses": 7
+    },
+    "分子网络": {
+      "hits": 15,
+      "theses": 2
+    },
+    "校准曲线": {
+      "hits": 67,
+      "theses": 5
+    },
+    "检出限": {
+      "hits": 82,
+      "theses": 16
+    },
+    "回收率": {
+      "hits": 203,
+      "theses": 21
+    },
+    "平行样": {
+      "hits": 13,
+      "theses": 8
+    },
+    "空白对照": {
+      "hits": 37,
+      "theses": 14
+    },
+    "呈显著正相关": {
+      "hits": 76,
+      "theses": 15
+    },
+    "呈显著负相关": {
+      "hits": 49,
+      "theses": 12
+    },
+    "显著高于": {
+      "hits": 197,
+      "theses": 24
+    },
+    "显著低于": {
+      "hits": 41,
+      "theses": 14
+    },
+    "无显著差异": {
+      "hits": 32,
+      "theses": 13
+    },
+    "方差分解": {
+      "hits": 7,
+      "theses": 3
+    },
+    "贡献率": {
+      "hits": 99,
+      "theses": 10
+    },
+    "主导因素": {
+      "hits": 2,
+      "theses": 2
+    },
+    "驱动因素": {
+      "hits": 98,
+      "theses": 14
+    },
+    "群落结构": {
+      "hits": 301,
+      "theses": 15
+    },
+    "共现网络": {
+      "hits": 63,
+      "theses": 5
+    },
+    "可能归因于": {
+      "hits": 19,
+      "theses": 11
+    },
+    "推测": {
+      "hits": 149,
+      "theses": 25
+    },
+    "提示": {
+      "hits": 31,
+      "theses": 10
+    },
+    "进一步表明": {
+      "hits": 13,
+      "theses": 9
+    },
+    "一定程度上": {
+      "hits": 71,
+      "theses": 20
+    },
+    "总体而言": {
+      "hits": 53,
+      "theses": 18
+    },
+    "综上所述": {
+      "hits": 78,
+      "theses": 21
+    },
+    "由此可见": {
+      "hits": 19,
+      "theses": 9
+    },
+    "与已有研究一致": {
+      "hits": 0,
+      "theses": 0
+    },
+    "相比之下": {
+      "hits": 65,
+      "theses": 19
+    },
+    "归因于": {
+      "hits": 58,
+      "theses": 19
+    },
+    "可解释性": {
+      "hits": 8,
+      "theses": 6
+    },
+    "特征重要性": {
+      "hits": 25,
+      "theses": 3
+    },
+    "交叉验证": {
+      "hits": 73,
+      "theses": 13
+    },
+    "超参数": {
+      "hits": 160,
+      "theses": 7
+    },
+    "过拟合": {
+      "hits": 65,
+      "theses": 11
+    }
+  },
+  "ai_isms": {
+    "值得注意的是": {
+      "hits": 157,
+      "theses": 28
+    },
+    "不仅如此": {
+      "hits": 13,
+      "theses": 4
+    },
+    "总而言之": {
+      "hits": 6,
+      "theses": 5
+    },
+    "毋庸置疑": {
+      "hits": 0,
+      "theses": 0
+    },
+    "显而易见": {
+      "hits": 0,
+      "theses": 0
+    },
+    "画上句号": {
+      "hits": 0,
+      "theses": 0
+    },
+    "提供了有力支撑": {
+      "hits": 0,
+      "theses": 0
+    },
+    "奠定了坚实基础": {
+      "hits": 0,
+      "theses": 0
+    },
+    "开辟了新思路": {
+      "hits": 0,
+      "theses": 0
+    },
+    "深入剖析": {
+      "hits": 2,
+      "theses": 2
+    },
+    "深刻揭示": {
+      "hits": 1,
+      "theses": 1
+    },
+    "显著态势": {
+      "hits": 0,
+      "theses": 0
+    },
+    "重要抓手": {
+      "hits": 0,
+      "theses": 0
+    },
+    "赋能": {
+      "hits": 0,
+      "theses": 0
+    },
+    "综上所述，本研究不仅": {
+      "hits": 0,
+      "theses": 0
+    },
+    "双刃剑": {
+      "hits": 1,
+      "theses": 1
+    },
+    "至关重要": {
+      "hits": 98,
+      "theses": 25
+    },
+    "不可或缺": {
+      "hits": 15,
+      "theses": 12
+    },
+    "扮演着重要角色": {
+      "hits": 1,
+      "theses": 1
+    },
+    "具有重要意义": {
+      "hits": 51,
+      "theses": 24
+    },
+    "迫在眉睫": {
+      "hits": 4,
+      "theses": 4
+    },
+    "不容忽视": {
+      "hits": 33,
+      "theses": 15
+    }
+  },
+  "statistical_patterns": {
+    "大写P值 (P < / P =)": {
+      "hits": 356,
+      "theses": 10
+    },
+    "小写p值 (p < / p =)": {
+      "hits": 895,
+      "theses": 20
+    },
+    "均值±标准差 (±)": {
+      "hits": 5732,
+      "theses": 28
+    },
+    "决定系数 (R2 / R²)": {
+      "hits": 31,
+      "theses": 11
+    },
+    "相关系数 (r / ρ)": {
+      "hits": 79,
+      "theses": 7
+    },
+    "干重表述 (干重 / dw)": {
+      "hits": 145,
+      "theses": 20
+    },
+    "四分位/中位数 (中位数 / IQR)": {
+      "hits": 181,
+      "theses": 19
+    },
+    "单位 μg/kg 或 ng/g": {
+      "hits": 786,
+      "theses": 14
+    }
+  },
+  "per_thesis": [
+    {
+      "id": "B1-01",
+      "author": "李彧博",
+      "institution": "同济大学",
+      "body_chars": 85524,
+      "sentence_count": 1081,
+      "median_sentence_len": 49
+    },
+    {
+      "id": "B1-02",
+      "author": "徐逸文",
+      "institution": "浙江大学",
+      "body_chars": 129205,
+      "sentence_count": 1078,
+      "median_sentence_len": 63.0
+    },
+    {
+      "id": "B1-03",
+      "author": "陈曦",
+      "institution": "大连理工大学",
+      "body_chars": 116449,
+      "sentence_count": 852,
+      "median_sentence_len": 51.0
+    },
+    {
+      "id": "B1-04",
+      "author": "邓化",
+      "institution": "华东师范大学",
+      "body_chars": 160360,
+      "sentence_count": 1413,
+      "median_sentence_len": 52
+    },
+    {
+      "id": "B1-05",
+      "author": "吴洁",
+      "institution": "中国科学院大学(中国科学院烟台海岸带研究所)",
+      "body_chars": 139786,
+      "sentence_count": 1417,
+      "median_sentence_len": 56
+    },
+    {
+      "id": "B1-06",
+      "author": "林晓龙",
+      "institution": "中国科学院大学(中国科学院东北地理与农业生态研究所)",
+      "body_chars": 118720,
+      "sentence_count": 1266,
+      "median_sentence_len": 54.0
+    },
+    {
+      "id": "B2-01",
+      "author": "叶浪杰",
+      "institution": "南京理工大学",
+      "body_chars": 213025,
+      "sentence_count": 1524,
+      "median_sentence_len": 55.5
+    },
+    {
+      "id": "B2-02",
+      "author": "孟维坤",
+      "institution": "南京理工大学",
+      "body_chars": 127943,
+      "sentence_count": 1014,
+      "median_sentence_len": 50.0
+    },
+    {
+      "id": "B2-03",
+      "author": "韩文婧",
+      "institution": "大连理工大学",
+      "body_chars": 120611,
+      "sentence_count": 1067,
+      "median_sentence_len": 41
+    },
+    {
+      "id": "B2-04",
+      "author": "王昆",
+      "institution": "浙江大学",
+      "body_chars": 136696,
+      "sentence_count": 1176,
+      "median_sentence_len": 51.0
+    },
+    {
+      "id": "B2-05",
+      "author": "姜洁如",
+      "institution": "广东工业大学",
+      "body_chars": 167587,
+      "sentence_count": 1187,
+      "median_sentence_len": 54
+    },
+    {
+      "id": "B2-06",
+      "author": "万怡贝",
+      "institution": "中国地质大学",
+      "body_chars": 121710,
+      "sentence_count": 1316,
+      "median_sentence_len": 54.0
+    },
+    {
+      "id": "B3-01",
+      "author": "胡蓓蓓",
+      "institution": "中国科学院大学(中国科学院广州地球化学研究所)",
+      "body_chars": 152849,
+      "sentence_count": 1069,
+      "median_sentence_len": 68
+    },
+    {
+      "id": "B3-02",
+      "author": "邹磊",
+      "institution": "华中农业大学",
+      "body_chars": 142908,
+      "sentence_count": 1193,
+      "median_sentence_len": 61
+    },
+    {
+      "id": "B3-03",
+      "author": "王婷",
+      "institution": "南京大学",
+      "body_chars": 107105,
+      "sentence_count": 796,
+      "median_sentence_len": 67.0
+    },
+    {
+      "id": "B3-04",
+      "author": "曹俊豪",
+      "institution": "西北农林科技大学",
+      "body_chars": 136024,
+      "sentence_count": 1420,
+      "median_sentence_len": 49.0
+    },
+    {
+      "id": "B3-05",
+      "author": "王栋",
+      "institution": "兰州大学",
+      "body_chars": 131446,
+      "sentence_count": 1117,
+      "median_sentence_len": 57
+    },
+    {
+      "id": "B3-06",
+      "author": "戚瑞敏",
+      "institution": "中国农业科学院",
+      "body_chars": 109286,
+      "sentence_count": 835,
+      "median_sentence_len": 67
+    },
+    {
+      "id": "B3-07",
+      "author": "王彦婷",
+      "institution": "浙江大学",
+      "body_chars": 107313,
+      "sentence_count": 1236,
+      "median_sentence_len": 53.0
+    },
+    {
+      "id": "B4-01",
+      "author": "杨琼",
+      "institution": "中南大学",
+      "body_chars": 123739,
+      "sentence_count": 1656,
+      "median_sentence_len": 42.0
+    },
+    {
+      "id": "B4-02",
+      "author": "巨然",
+      "institution": "大连理工大学",
+      "body_chars": 93746,
+      "sentence_count": 886,
+      "median_sentence_len": 50.0
+    },
+    {
+      "id": "B4-03",
+      "author": "王晓晴",
+      "institution": "中国科学院大学(中国科学院烟台海岸带研究所)",
+      "body_chars": 116644,
+      "sentence_count": 794,
+      "median_sentence_len": 69.0
+    },
+    {
+      "id": "B4-04",
+      "author": "黄燕鹏",
+      "institution": "哈尔滨工业大学",
+      "body_chars": 124831,
+      "sentence_count": 1619,
+      "median_sentence_len": 50
+    },
+    {
+      "id": "B4-05",
+      "author": "张帅",
+      "institution": "浙江大学",
+      "body_chars": 80249,
+      "sentence_count": 1082,
+      "median_sentence_len": 47.0
+    },
+    {
+      "id": "B5-01",
+      "author": "贺薇",
+      "institution": "华北电力大学(北京)",
+      "body_chars": 179397,
+      "sentence_count": 1254,
+      "median_sentence_len": 63.0
+    },
+    {
+      "id": "B5-02",
+      "author": "陈苗",
+      "institution": "同济大学",
+      "body_chars": 112728,
+      "sentence_count": 984,
+      "median_sentence_len": 58.0
+    },
+    {
+      "id": "B5-03",
+      "author": "艾舜豪",
+      "institution": "南昌大学",
+      "body_chars": 97494,
+      "sentence_count": 730,
+      "median_sentence_len": 57.0
+    },
+    {
+      "id": "B5-04",
+      "author": "鞠含俞",
+      "institution": "中国科学院大学(中国科学院东北地理与农业生态研究所)",
+      "body_chars": 129954,
+      "sentence_count": 1320,
+      "median_sentence_len": 45.0
+    },
+    {
+      "id": "B5-05",
+      "author": "李燕",
+      "institution": "哈尔滨工业大学",
+      "body_chars": 112755,
+      "sentence_count": 1251,
+      "median_sentence_len": 47
+    },
+    {
+      "id": "B6-01",
+      "author": "黄晓伟",
+      "institution": "浙江大学",
+      "body_chars": 138908,
+      "sentence_count": 1034,
+      "median_sentence_len": 66.0
+    },
+    {
+      "id": "B6-02",
+      "author": "李长超",
+      "institution": "山东大学",
+      "body_chars": 272650,
+      "sentence_count": 905,
+      "median_sentence_len": 65
+    },
+    {
+      "id": "B6-03",
+      "author": "黄福鑫",
+      "institution": "东北农业大学",
+      "body_chars": 103756,
+      "sentence_count": 1192,
+      "median_sentence_len": 51.0
+    },
+    {
+      "id": "B6-04",
+      "author": "马菁",
+      "institution": "四川农业大学",
+      "body_chars": 121577,
+      "sentence_count": 1411,
+      "median_sentence_len": 49
+    },
+    {
+      "id": "B6-05",
+      "author": "蔡燕萍",
+      "institution": "北京科技大学",
+      "body_chars": 291986,
+      "sentence_count": 1745,
+      "median_sentence_len": 57
+    }
+  ]
+}
